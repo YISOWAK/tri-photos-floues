@@ -1,0 +1,16 @@
+# Environnements Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Photos et resultats : on ne pousse PAS les photos sur GitHub
+exemples/
+_tri/
+*.csv
+
+# Fichiers OS / editeur
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
